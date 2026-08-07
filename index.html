@@ -160,10 +160,38 @@
     @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
     .social-icons a { display: inline-block; background: #fff; width: 48px; height: 48px; line-height: 48px; text-align: center; border-radius: 60px; margin-right: 12px; color: #006838; box-shadow: 0 4px 10px rgba(0,0,0,0.02); transition: 0.3s; }
     .social-icons a:hover { background: #D4AF37; color: #fff; transform: translateY(-4px); }
-    footer { background: #006838; color: #f0f7f1; padding: 40px 0 20px; }
-    footer a { color: #d4e8d4; }
-    footer .footer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px,1fr)); gap: 30px; }
-    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 20px; margin-top: 30px; text-align: center; font-size: 0.9rem; }
+    
+    /* ----- FOOTER ENHANCED ----- */
+    footer { background: #006838; color: #f0f7f1; padding: 60px 0 30px; }
+    footer .footer-logo-text { 
+      font-family: 'Playfair Display', serif; 
+      font-weight: 700; 
+      font-size: 1.6rem; 
+      line-height: 1.2; 
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    footer .footer-logo-text .dazzling { color: #00A651; }
+    footer .footer-logo-text .beauty { color: #D4AF37; }
+    footer .footer-logo-text .studio { color: #D4AF37; display: block; font-size: 0.7rem; letter-spacing: 4px; font-weight: 600; margin-top: -2px; opacity: 0.8; }
+    footer .footer-logo-text .brand-line { display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap; }
+    footer .tagline { color: #b5d6b5; font-size: 0.9rem; margin-top: 4px; letter-spacing: 0.5px; }
+    footer .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 30px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    @media (max-width: 992px) { footer .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; } }
+    @media (max-width: 576px) { footer .footer-grid { grid-template-columns: 1fr; gap: 24px; } }
+    footer .footer-col h4 { font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1.1rem; color: #D4AF37; margin-bottom: 16px; letter-spacing: 0.5px; position: relative; display: inline-block; }
+    footer .footer-col h4::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 30px; height: 2px; background: #D4AF37; }
+    footer .footer-col ul { list-style: none; margin-top: 12px; }
+    footer .footer-col ul li { margin-bottom: 10px; }
+    footer .footer-col ul li a { color: #c8e0c8; transition: 0.3s; font-size: 0.9rem; }
+    footer .footer-col ul li a:hover { color: #D4AF37; padding-left: 6px; }
+    footer .footer-col p { color: #c8e0c8; font-size: 0.9rem; margin-bottom: 8px; }
+    footer .footer-col p i { color: #D4AF37; width: 22px; }
+    footer .footer-social { margin-top: 16px; }
+    footer .footer-social a { display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background: rgba(255,255,255,0.06); border-radius: 50%; color: #fff; margin-right: 10px; transition: 0.3s; font-size: 1rem; border: 1px solid rgba(255,255,255,0.05); }
+    footer .footer-social a:hover { background: #D4AF37; color: #006838; transform: translateY(-3px); border-color: #D4AF37; }
+    .footer-bottom { padding-top: 20px; margin-top: 0; text-align: center; font-size: 0.85rem; color: #a0c8a0; letter-spacing: 0.5px; }
+    .footer-bottom span { color: #D4AF37; }
     /* floating */
     .floating { position: fixed; bottom: 28px; right: 28px; z-index: 888; display: flex; flex-direction: column; gap: 12px; }
     .floating a { background: #25D366; width: 56px; height: 56px; border-radius: 60px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.6rem; box-shadow: 0 4px 20px rgba(37,211,102,0.3); transition: 0.3s; }
@@ -430,16 +458,61 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- FOOTER ENHANCED -->
   <footer>
     <div class="container">
       <div class="footer-grid">
-        <div><img src="assets/images/logo.png" alt="Dazzling Beauty Studio" style="max-height:50px;" onerror="this.src='https://placehold.co/150x50/006838/FBF7ED?text=Dazzling'"><p>Enhance Your Beauty, Inspire Your Confidence</p></div>
-        <div><h4>Quick Links</h4><a href="#home">Home</a><br><a href="#services">Services</a><br><a href="#training">Training</a><br><a href="#gallery">Gallery</a></div>
-        <div><h4>Contact</h4><p>Bharatpur-10, Chitwan</p><p>+977-9768562111</p></div>
-        <div><h4>Follow</h4><div class="social-icons"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-tiktok"></i></a></div></div>
+        <!-- Brand Column -->
+        <div class="footer-col">
+          <div class="footer-logo-text">
+            <span class="brand-line">
+              <span class="dazzling">Dazzling</span>
+              <span class="beauty">Beauty</span>
+            </span>
+            <span class="studio">STUDIO</span>
+          </div>
+          <p class="tagline">Enhance Your Beauty, Inspire Your Confidence</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#training">Training</a></li>
+            <li><a href="#opening">Opening Offer</a></li>
+          </ul>
+        </div>
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Nail Extension</a></li>
+            <li><a href="#services">Lashes Extension</a></li>
+            <li><a href="#services">Beauty Care</a></li>
+            <li><a href="#services">Bridal Makeup</a></li>
+            <li><a href="#training">Training</a></li>
+          </ul>
+        </div>
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Bharatpur-10, Chitwan</p>
+          <p><i class="fas fa-phone"></i> <a href="tel:+9779768562111">+977-9768562111</a></p>
+          <p><i class="fas fa-envelope"></i> <a href="mailto:info@dazzlingbeautystudio.com">info@dazzlingbeauty.com</a></p>
+          <p><i class="fas fa-clock"></i> 10:00 AM – 7:00 PM</p>
+        </div>
       </div>
-      <div class="footer-bottom">© 2026 Dazzling Beauty Studio. All Rights Reserved.</div>
+      <div class="footer-bottom">
+        © 2026 <span>Dazzling Beauty Studio</span>. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color:#D4AF37; font-size:0.8rem;"></i>
+      </div>
     </div>
   </footer>
 
