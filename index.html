@@ -84,18 +84,138 @@
       .hamburger { display: block; }
       .nav-actions .btn { display: none; }
     }
-    /* ----- HERO ----- */
-    .hero { min-height: 90vh; display: flex; align-items: center; background: linear-gradient(135deg, #006838 0%, #00A651 100%), url('assets/images/hero.jpg') center/cover no-repeat; background-blend-mode: overlay; padding: 40px 0; position: relative; }
-    .hero::before { content: ''; position: absolute; inset: 0; background: rgba(0, 104, 56, 0.3); }
-    .hero-content { position: relative; z-index: 2; max-width: 700px; color: #fff; }
-    .hero h1 { font-size: 4.2rem; line-height: 1.1; margin-bottom: 8px; text-shadow: 0 4px 20px rgba(0,0,0,0.2); }
-    .hero h2 { font-size: 1.8rem; font-weight: 400; color: #D4AF37; margin-bottom: 16px; letter-spacing: 1px; }
-    .hero p { font-size: 1.15rem; opacity: 0.9; margin-bottom: 32px; max-width: 550px; }
+    /* ----- HERO - FULL PAGE ENHANCED ----- */
+    .hero { 
+      min-height: 100vh; 
+      display: flex; 
+      align-items: center; 
+      background: linear-gradient(135deg, #006838 0%, #00A651 100%), url('assets/images/hero.jpg') center/cover no-repeat; 
+      background-blend-mode: overlay; 
+      padding: 40px 0; 
+      position: relative; 
+      overflow: hidden;
+    }
+    .hero::before { 
+      content: ''; 
+      position: absolute; 
+      inset: 0; 
+      background: rgba(0, 104, 56, 0.25); 
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 150px;
+      background: linear-gradient(to top, #FBF7ED 0%, transparent 100%);
+      pointer-events: none;
+    }
+    .hero-content { 
+      position: relative; 
+      z-index: 2; 
+      max-width: 750px; 
+      color: #fff; 
+      padding: 40px 0;
+      animation: heroFadeIn 1.2s ease forwards;
+    }
+    @keyframes heroFadeIn {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .hero .hero-badge {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 6px 20px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      color: #D4AF37;
+      margin-bottom: 20px;
+      backdrop-filter: blur(4px);
+    }
+    .hero h1 { 
+      font-size: 4.8rem; 
+      line-height: 1.05; 
+      margin-bottom: 8px; 
+      text-shadow: 0 4px 30px rgba(0,0,0,0.15);
+      font-weight: 700;
+    }
+    .hero h1 .highlight { color: #D4AF37; }
+    .hero h2 { 
+      font-size: 2rem; 
+      font-weight: 400; 
+      color: #D4AF37; 
+      margin-bottom: 16px; 
+      letter-spacing: 1px;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+    }
+    .hero p { 
+      font-size: 1.2rem; 
+      opacity: 0.92; 
+      margin-bottom: 36px; 
+      max-width: 550px; 
+      line-height: 1.8;
+      font-weight: 300;
+    }
     .hero-buttons { display: flex; flex-wrap: wrap; gap: 16px; }
-    .hero .btn { background: #D4AF37; color: #17221C; }
-    .hero .btn-outline { border-color: #fff; color: #fff; }
-    .hero .btn-outline:hover { background: #fff; color: #006838; }
-    @media (max-width: 768px) { .hero h1 { font-size: 2.8rem; } .hero h2 { font-size: 1.3rem; } }
+    .hero .btn { 
+      background: #D4AF37; 
+      color: #17221C; 
+      padding: 14px 44px; 
+      font-size: 1rem;
+      box-shadow: 0 8px 30px rgba(212, 175, 55, 0.35);
+    }
+    .hero .btn:hover { 
+      transform: translateY(-4px); 
+      box-shadow: 0 12px 40px rgba(212, 175, 55, 0.45);
+    }
+    .hero .btn-outline { 
+      border-color: #fff; 
+      color: #fff; 
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(4px);
+    }
+    .hero .btn-outline:hover { 
+      background: #fff; 
+      color: #006838; 
+      transform: translateY(-4px);
+    }
+    .hero .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 40px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .hero .hero-stats .stat {
+      text-align: left;
+    }
+    .hero .hero-stats .stat .number {
+      font-size: 1.8rem;
+      font-weight: 700;
+      font-family: 'Playfair Display', serif;
+      color: #D4AF37;
+      display: block;
+    }
+    .hero .hero-stats .stat .label {
+      font-size: 0.85rem;
+      opacity: 0.7;
+      letter-spacing: 0.5px;
+    }
+    @media (max-width: 768px) { 
+      .hero h1 { font-size: 3.2rem; } 
+      .hero h2 { font-size: 1.5rem; }
+      .hero p { font-size: 1rem; }
+      .hero .hero-stats { gap: 20px; flex-wrap: wrap; }
+      .hero .hero-stats .stat .number { font-size: 1.4rem; }
+    }
+    @media (max-width: 480px) { 
+      .hero h1 { font-size: 2.5rem; } 
+      .hero h2 { font-size: 1.2rem; }
+    }
     /* ----- GRAND OPENING CARD ----- */
     .opening-card { background: linear-gradient(145deg, #FBF7ED, #f3efe5); border-radius: 40px; padding: 50px 40px; box-shadow: 0 20px 60px rgba(0,0,0,0.06); border: 1px solid rgba(212, 175, 55, 0.2); position: relative; overflow: hidden; }
     .opening-card::before { content: '✨'; position: absolute; top: -30px; right: -30px; font-size: 10rem; opacity: 0.04; }
@@ -200,7 +320,7 @@
     .floating .top { background: #D4AF37; box-shadow: 0 4px 20px rgba(212,175,55,0.3); }
     /* misc */
     .map-placeholder { background: #e6e2d9; border-radius: 24px; height: 200px; display: flex; align-items: center; justify-content: center; color: #006838; font-weight: 500; }
-    @media (max-width: 480px) { .section-title { font-size: 2.2rem; } .hero h1 { font-size: 2.2rem; } }
+    @media (max-width: 480px) { .section-title { font-size: 2.2rem; } }
     /* Mobile dropdown toggle */
     .dropdown-toggle { cursor: pointer; }
     .dropdown-toggle i { font-size: 0.7rem; margin-left: 4px; }
@@ -248,15 +368,34 @@
     </div>
   </header>
 
-  <!-- HERO -->
+  <!-- HERO - FULL PAGE ENHANCED -->
   <section id="home" class="hero">
     <div class="container hero-content">
-      <h1>Dazzling Beauty Studio</h1>
-      <h2>Enhance Your Beauty, <br>Inspire Your Confidence.</h2>
+      <span class="hero-badge"><i class="fas fa-star"></i> PREMIUM BEAUTY SALON</span>
+      <h1>Dazzling <span class="highlight">Beauty</span> Studio</h1>
+      <h2>Enhance Your Beauty,<br>Inspire Your Confidence.</h2>
       <p>Premium beauty services, nail extension, lashes extension, beauty care and professional training in Bharatpur, Chitwan.</p>
       <div class="hero-buttons">
         <a href="#appointment" class="btn">BOOK APPOINTMENT</a>
         <a href="tel:+9779768562111" class="btn btn-outline">CALL NOW</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="number">500+</span>
+          <span class="label">Happy Clients</span>
+        </div>
+        <div class="stat">
+          <span class="number">100+</span>
+          <span class="label">Training Students</span>
+        </div>
+        <div class="stat">
+          <span class="number">15+</span>
+          <span class="label">Beauty Services</span>
+        </div>
+        <div class="stat">
+          <span class="number">5★</span>
+          <span class="label">Premium Experience</span>
+        </div>
       </div>
     </div>
   </section>
