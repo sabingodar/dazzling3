@@ -43,29 +43,47 @@
     /* ----- HEADER / NAVIGATION ----- */
     header { position: sticky; top: 0; z-index: 999; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); box-shadow: 0 2px 20px rgba(0,0,0,0.04); padding: 12px 0; transition: 0.3s; }
     .header-flex { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
-    .logo-area { display: flex; align-items: center; gap: 12px; }
-    .logo-area img { max-height: 60px; width: auto; }
-    .logo-text { font-size: 1.2rem; font-weight: 700; color: #006838; letter-spacing: -0.5px; }
-    .logo-text small { display: block; font-size: 0.7rem; font-weight: 300; color: #17221C; letter-spacing: 1px; }
-    nav ul { display: flex; gap: 28px; list-style: none; font-weight: 500; }
-    nav ul li a { transition: 0.3s; font-size: 0.95rem; position: relative; }
+    .logo-area { display: flex; align-items: center; gap: 8px; }
+    .logo-text { 
+      font-family: 'Playfair Display', serif; 
+      font-weight: 700; 
+      font-size: 1.5rem; 
+      line-height: 1.1; 
+      letter-spacing: -0.5px;
+    }
+    .logo-text .dazzling { color: #00A651; }
+    .logo-text .beauty { color: #006838; }
+    .logo-text .studio { color: #D4AF37; display: block; font-size: 0.65rem; letter-spacing: 3px; font-weight: 600; margin-top: -2px; }
+    .logo-text .brand-line { display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap; }
+    nav ul { display: flex; gap: 28px; list-style: none; font-weight: 500; align-items: center; }
+    nav ul li { position: relative; }
+    nav ul li a { transition: 0.3s; font-size: 0.95rem; position: relative; display: block; padding: 4px 0; }
     nav ul li a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #D4AF37; transition: 0.3s; }
     nav ul li a:hover { color: #00A651; }
     nav ul li a:hover::after { width: 100%; }
+    /* Dropdown styles */
+    nav ul li .dropdown { display: none; position: absolute; top: 100%; left: 0; background: #fff; min-width: 180px; box-shadow: 0 12px 30px rgba(0,0,0,0.08); border-radius: 12px; padding: 10px 0; border: 1px solid #f0ede5; }
+    nav ul li .dropdown li { padding: 0; border: none; }
+    nav ul li .dropdown li a { padding: 8px 20px; font-weight: 400; font-size: 0.9rem; }
+    nav ul li .dropdown li a::after { display: none; }
+    nav ul li .dropdown li a:hover { background: #f8f6f0; color: #00A651; }
+    nav ul li:hover .dropdown { display: block; }
     .nav-actions { display: flex; align-items: center; gap: 16px; }
     .nav-actions .btn { padding: 8px 24px; font-size: 0.9rem; }
     .hamburger { display: none; font-size: 1.8rem; cursor: pointer; color: #006838; background: none; border: none; }
     /* Mobile nav */
     @media (max-width: 992px) {
-      nav ul { display: none; flex-direction: column; background: #fff; position: absolute; top: 75px; left: 0; width: 100%; padding: 24px; box-shadow: 0 12px 30px rgba(0,0,0,0.05); border-radius: 0 0 20px 20px; }
+      nav ul { display: none; flex-direction: column; background: #fff; position: absolute; top: 75px; left: 0; width: 100%; padding: 24px; box-shadow: 0 12px 30px rgba(0,0,0,0.05); border-radius: 0 0 20px 20px; gap: 0; }
       nav ul.active { display: flex; }
-      nav ul li { padding: 8px 0; border-bottom: 1px solid #f0ede5; }
+      nav ul li { padding: 8px 0; border-bottom: 1px solid #f0ede5; width: 100%; }
+      nav ul li .dropdown { display: none !important; position: static; box-shadow: none; padding-left: 20px; border: none; background: transparent; }
+      nav ul li .dropdown li { border: none; }
+      nav ul li .dropdown li a { padding: 6px 0; }
+      nav ul li:hover .dropdown { display: none !important; }
+      nav ul li .dropdown.open { display: block !important; }
       .hamburger { display: block; }
       .nav-actions .btn { display: none; }
-      .nav-actions .btn-mobile { display: inline-block; }
     }
-    .btn-mobile { display: none; }
-    @media (max-width: 992px) { .btn-mobile { display: inline-block; } }
     /* ----- HERO ----- */
     .hero { min-height: 90vh; display: flex; align-items: center; background: linear-gradient(135deg, #006838 0%, #00A651 100%), url('assets/images/hero.jpg') center/cover no-repeat; background-blend-mode: overlay; padding: 40px 0; position: relative; }
     .hero::before { content: ''; position: absolute; inset: 0; background: rgba(0, 104, 56, 0.3); }
@@ -155,6 +173,14 @@
     /* misc */
     .map-placeholder { background: #e6e2d9; border-radius: 24px; height: 200px; display: flex; align-items: center; justify-content: center; color: #006838; font-weight: 500; }
     @media (max-width: 480px) { .section-title { font-size: 2.2rem; } .hero h1 { font-size: 2.2rem; } }
+    /* Mobile dropdown toggle */
+    .dropdown-toggle { cursor: pointer; }
+    .dropdown-toggle i { font-size: 0.7rem; margin-left: 4px; }
+    @media (max-width: 992px) {
+      .dropdown-toggle i { display: inline-block; }
+      nav ul li .dropdown { position: static; }
+      nav ul li .dropdown.open { display: block !important; }
+    }
   </style>
 </head>
 <body>
@@ -162,8 +188,13 @@
   <header>
     <div class="container header-flex">
       <div class="logo-area">
-        <img src="assets/images/logo.png" alt="Dazzling Beauty Studio Logo" onerror="this.src='https://placehold.co/200x60/006838/FBF7ED?text=Dazzling+Beauty+Studio'">
-        <div class="logo-text">Dazzling <small>BEAUTY STUDIO</small></div>
+        <div class="logo-text">
+          <span class="brand-line">
+            <span class="dazzling">Dazzling</span>
+            <span class="beauty">Beauty</span>
+          </span>
+          <span class="studio">STUDIO</span>
+        </div>
       </div>
       <nav>
         <ul id="navMenu">
@@ -171,10 +202,15 @@
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#training">Training</a></li>
-          <li><a href="#opening">Opening Offer</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#testimonials">Testimonials</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#opening">Offer</a></li>
+          <li class="has-dropdown">
+            <a href="#" class="dropdown-toggle" id="infoToggle">Info <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown" id="infoDropdown">
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </li>
         </ul>
       </nav>
       <div class="nav-actions">
@@ -197,7 +233,7 @@
     </div>
   </section>
 
-  <!-- GRAND OPENING -->
+  <!-- GRAND OPENING / OFFER -->
   <section id="opening" class="section-padding cream-bg">
     <div class="container">
       <div class="opening-card">
@@ -432,9 +468,21 @@
         if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) navMenu.classList.remove('active');
       });
 
-      // Countdown (dummy: until 2083/03/28 approx, we set a future date)
+      // Mobile dropdown toggle
+      const infoToggle = document.getElementById('infoToggle');
+      const infoDropdown = document.getElementById('infoDropdown');
+      if (infoToggle && infoDropdown) {
+        infoToggle.addEventListener('click', function(e) {
+          e.preventDefault();
+          if (window.innerWidth <= 992) {
+            infoDropdown.classList.toggle('open');
+          }
+        });
+      }
+
+      // Countdown
       function updateCountdown() {
-        const target = new Date('2026-05-15T00:00:00'); // approx 2083/03/28
+        const target = new Date('2026-05-15T00:00:00');
         const now = new Date();
         const diff = Math.max(0, target - now);
         const days = Math.floor(diff / (1000*60*60*24));
@@ -446,7 +494,7 @@
       updateCountdown();
       setInterval(updateCountdown, 1000);
 
-      // Counter animation on scroll
+      // Counter animation
       const counters = document.querySelectorAll('.stat-number');
       let counted = false;
       function animateCounters() {
@@ -503,6 +551,7 @@
           const target = document.querySelector(href);
           if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
           if (navMenu.classList.contains('active')) navMenu.classList.remove('active');
+          if (infoDropdown) infoDropdown.classList.remove('open');
         });
       });
     })();
