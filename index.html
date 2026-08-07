@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Dazzling Beauty Studio – Premium Salon & Training</title>
+  <meta name="description" content="Dazzling Beauty Studio: premium beauty services, nail & lashes extension, professional training in Bharatpur, Chitwan. Grand opening 2083/03/28.">
+  <meta name="keywords" content="beauty salon, nail extension, lashes extension, bridal makeup, beauty training, Bharatpur, Chitwan, Nepal">
+  <link rel="canonical" href="https://www.dazzlingbeautystudio.com/">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dazzling Beauty Studio – Enhance Your Beauty, Inspire Your Confidence">
+  <meta property="og:description" content="Premium beauty services, nail & lashes extension, professional training in Bharatpur, Chitwan. Grand opening 2083/03/28.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.dazzlingbeautystudio.com/">
+  <meta property="og:image" content="assets/images/logo.png">
+  <!-- Google Fonts + Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- RESET & BASE ----- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #FBF7ED; color: #17221C; scroll-behavior: smooth; line-height: 1.6; }
+    h1, h2, h3, h4, .heading-font { font-family: 'Playfair Display', serif; font-weight: 700; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    .gold-text { color: #D4AF37; }
+    .green-text { color: #00A651; }
+    .dark-green { color: #006838; }
+    .cream-bg { background: #FBF7ED; }
+    .section-padding { padding: 80px 0; }
+    .section-title { font-size: 2.8rem; margin-bottom: 16px; position: relative; }
+    .section-title span { color: #D4AF37; }
+    .section-subtitle { font-weight: 400; font-size: 1.1rem; color: #006838; letter-spacing: 1px; margin-bottom: 32px; }
+    .btn { display: inline-block; background: #D4AF37; color: #17221C; padding: 12px 36px; border-radius: 50px; font-weight: 600; transition: all 0.3s ease; border: none; cursor: pointer; font-family: 'Poppins', sans-serif; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3); }
+    .btn:hover { background: #b8962e; transform: translateY(-3px); box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4); }
+    .btn-outline { background: transparent; border: 2px solid #D4AF37; color: #D4AF37; box-shadow: none; }
+    .btn-outline:hover { background: #D4AF37; color: #17221C; }
+    .btn-green { background: #00A651; color: #fff; box-shadow: 0 4px 15px rgba(0, 166, 81, 0.3); }
+    .btn-green:hover { background: #008a42; }
+    /* ----- HEADER / NAVIGATION ----- */
+    header { position: sticky; top: 0; z-index: 999; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); box-shadow: 0 2px 20px rgba(0,0,0,0.04); padding: 12px 0; transition: 0.3s; }
+    .header-flex { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    .logo-area { display: flex; align-items: center; gap: 12px; }
+    .logo-area img { max-height: 60px; width: auto; }
+    .logo-text { font-size: 1.2rem; font-weight: 700; color: #006838; letter-spacing: -0.5px; }
+    .logo-text small { display: block; font-size: 0.7rem; font-weight: 300; color: #17221C; letter-spacing: 1px; }
+    nav ul { display: flex; gap: 28px; list-style: none; font-weight: 500; }
+    nav ul li a { transition: 0.3s; font-size: 0.95rem; position: relative; }
+    nav ul li a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #D4AF37; transition: 0.3s; }
+    nav ul li a:hover { color: #00A651; }
+    nav ul li a:hover::after { width: 100%; }
+    .nav-actions { display: flex; align-items: center; gap: 16px; }
+    .nav-actions .btn { padding: 8px 24px; font-size: 0.9rem; }
+    .hamburger { display: none; font-size: 1.8rem; cursor: pointer; color: #006838; background: none; border: none; }
+    /* Mobile nav */
+    @media (max-width: 992px) {
+      nav ul { display: none; flex-direction: column; background: #fff; position: absolute; top: 75px; left: 0; width: 100%; padding: 24px; box-shadow: 0 12px 30px rgba(0,0,0,0.05); border-radius: 0 0 20px 20px; }
+      nav ul.active { display: flex; }
+      nav ul li { padding: 8px 0; border-bottom: 1px solid #f0ede5; }
+      .hamburger { display: block; }
+      .nav-actions .btn { display: none; }
+      .nav-actions .btn-mobile { display: inline-block; }
+    }
+    .btn-mobile { display: none; }
+    @media (max-width: 992px) { .btn-mobile { display: inline-block; } }
+    /* ----- HERO ----- */
+    .hero { min-height: 90vh; display: flex; align-items: center; background: linear-gradient(135deg, #006838 0%, #00A651 100%), url('assets/images/hero.jpg') center/cover no-repeat; background-blend-mode: overlay; padding: 40px 0; position: relative; }
+    .hero::before { content: ''; position: absolute; inset: 0; background: rgba(0, 104, 56, 0.3); }
+    .hero-content { position: relative; z-index: 2; max-width: 700px; color: #fff; }
+    .hero h1 { font-size: 4.2rem; line-height: 1.1; margin-bottom: 8px; text-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+    .hero h2 { font-size: 1.8rem; font-weight: 400; color: #D4AF37; margin-bottom: 16px; letter-spacing: 1px; }
+    .hero p { font-size: 1.15rem; opacity: 0.9; margin-bottom: 32px; max-width: 550px; }
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 16px; }
+    .hero .btn { background: #D4AF37; color: #17221C; }
+    .hero .btn-outline { border-color: #fff; color: #fff; }
+    .hero .btn-outline:hover { background: #fff; color: #006838; }
+    @media (max-width: 768px) { .hero h1 { font-size: 2.8rem; } .hero h2 { font-size: 1.3rem; } }
+    /* ----- GRAND OPENING CARD ----- */
+    .opening-card { background: linear-gradient(145deg, #FBF7ED, #f3efe5); border-radius: 40px; padding: 50px 40px; box-shadow: 0 20px 60px rgba(0,0,0,0.06); border: 1px solid rgba(212, 175, 55, 0.2); position: relative; overflow: hidden; }
+    .opening-card::before { content: '✨'; position: absolute; top: -30px; right: -30px; font-size: 10rem; opacity: 0.04; }
+    .opening-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
+    @media (max-width: 768px) { .opening-grid { grid-template-columns: 1fr; } }
+    .opening-highlights { display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
+    .opening-highlights span { background: #fff; padding: 6px 18px; border-radius: 50px; border-left: 4px solid #D4AF37; font-weight: 500; box-shadow: 0 2px 8px rgba(0,0,0,0.02); }
+    .gold-badge { background: #D4AF37; color: #17221C; padding: 8px 20px; border-radius: 50px; font-weight: 600; display: inline-block; }
+    /* ----- SERVICES CARDS ----- */
+    .service-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 30px; margin-top: 20px; }
+    .service-card { background: #fff; border-radius: 28px; padding: 28px 18px 22px; text-align: center; transition: 0.4s ease; box-shadow: 0 6px 24px rgba(0,0,0,0.02); border: 1px solid #f0ede5; }
+    .service-card:hover { transform: translateY(-12px); box-shadow: 0 20px 40px rgba(0, 104, 56, 0.06); border-color: #D4AF37; }
+    .service-card i { font-size: 2.8rem; color: #00A651; background: #f2faf5; padding: 16px; border-radius: 60px; }
+    .service-card h4 { margin: 16px 0 8px; font-size: 1.3rem; }
+    .service-card p { font-size: 0.9rem; color: #3d4d44; margin-bottom: 16px; }
+    .service-card .btn-sm { padding: 6px 20px; font-size: 0.8rem; }
+    /* ----- NAIL & LASHES SECTIONS ----- */
+    .dual-section { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    @media (max-width: 768px) { .dual-section { grid-template-columns: 1fr; } }
+    .feature-block { background: #fff; border-radius: 32px; padding: 36px 28px; box-shadow: 0 8px 30px rgba(0,0,0,0.02); border: 1px solid #f3efe5; }
+    .feature-block ul { list-style: none; margin: 16px 0 24px; }
+    .feature-block ul li { padding: 6px 0; display: flex; align-items: center; gap: 10px; }
+    .feature-block ul li i { color: #D4AF37; width: 22px; }
+    /* ----- TRAINING ----- */
+    .training-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px,1fr)); gap: 24px; }
+    .training-item { background: #fff; border-radius: 24px; padding: 24px; border-left: 6px solid #D4AF37; box-shadow: 0 4px 12px rgba(0,0,0,0.02); transition: 0.3s; }
+    .training-item:hover { transform: scale(1.01); }
+    /* ----- WHY CHOOSE ----- */
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap: 24px; }
+    .why-card { text-align: center; padding: 24px 12px; background: #fff; border-radius: 24px; box-shadow: 0 4px 14px rgba(0,0,0,0.02); transition: 0.3s; }
+    .why-card i { font-size: 2.4rem; color: #00A651; }
+    /* ----- STATS ----- */
+    .stats-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; text-align: center; }
+    @media (max-width: 768px) { .stats-grid { grid-template-columns: 1fr 1fr; } }
+    .stat-item { background: #fff; padding: 28px 12px; border-radius: 40px; box-shadow: 0 8px 24px rgba(0,0,0,0.02); }
+    .stat-number { font-size: 3.2rem; font-weight: 700; color: #006838; font-family: 'Playfair Display', serif; }
+    /* ----- GALLERY ----- */
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap: 16px; }
+    .gallery-item { position: relative; overflow: hidden; border-radius: 24px; cursor: pointer; }
+    .gallery-item img { transition: 0.5s; width: 100%; aspect-ratio: 1/1; object-fit: cover; }
+    .gallery-item:hover img { transform: scale(1.06); }
+    .gallery-item::after { content: '🔍'; position: absolute; inset: 0; background: rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; font-size: 2.4rem; opacity: 0; transition: 0.3s; }
+    .gallery-item:hover::after { opacity: 1; }
+    /* Lightbox */
+    .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: none; align-items: center; justify-content: center; z-index: 9999; }
+    .lightbox.active { display: flex; }
+    .lightbox img { max-width: 90%; max-height: 90%; border-radius: 20px; }
+    .lightbox .close { position: absolute; top: 30px; right: 40px; color: #fff; font-size: 3rem; cursor: pointer; }
+    /* ----- TESTIMONIALS CAROUSEL ----- */
+    .testimonial-slider { display: flex; gap: 30px; overflow-x: auto; padding: 20px 4px; scroll-snap-type: x mandatory; }
+    .testimonial-slider .testimonial-card { min-width: 300px; flex: 0 0 auto; background: #fff; border-radius: 32px; padding: 28px; scroll-snap-align: start; box-shadow: 0 6px 20px rgba(0,0,0,0.02); border: 1px solid #f0ede5; }
+    .stars { color: #D4AF37; letter-spacing: 2px; }
+    /* ----- APPOINTMENT FORM ----- */
+    .form-group { margin-bottom: 20px; }
+    .form-group label { font-weight: 500; display: block; margin-bottom: 4px; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 14px 18px; border-radius: 60px; border: 1px solid #ddd; background: #fff; font-family: 'Poppins', sans-serif; transition: 0.3s; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: #00A651; outline: none; box-shadow: 0 0 0 4px rgba(0,166,81,0.08); }
+    .form-group textarea { border-radius: 24px; min-height: 100px; }
+    .success-msg { background: #d4edda; color: #155724; padding: 16px 24px; border-radius: 60px; display: none; }
+    /* ----- CONTACT & FOOTER ----- */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
+    .social-icons a { display: inline-block; background: #fff; width: 48px; height: 48px; line-height: 48px; text-align: center; border-radius: 60px; margin-right: 12px; color: #006838; box-shadow: 0 4px 10px rgba(0,0,0,0.02); transition: 0.3s; }
+    .social-icons a:hover { background: #D4AF37; color: #fff; transform: translateY(-4px); }
+    footer { background: #006838; color: #f0f7f1; padding: 40px 0 20px; }
+    footer a { color: #d4e8d4; }
+    footer .footer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px,1fr)); gap: 30px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 20px; margin-top: 30px; text-align: center; font-size: 0.9rem; }
+    /* floating */
+    .floating { position: fixed; bottom: 28px; right: 28px; z-index: 888; display: flex; flex-direction: column; gap: 12px; }
+    .floating a { background: #25D366; width: 56px; height: 56px; border-radius: 60px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.6rem; box-shadow: 0 4px 20px rgba(37,211,102,0.3); transition: 0.3s; }
+    .floating a:hover { transform: scale(1.08); }
+    .floating .call { background: #00A651; box-shadow: 0 4px 20px rgba(0,166,81,0.3); }
+    .floating .top { background: #D4AF37; box-shadow: 0 4px 20px rgba(212,175,55,0.3); }
+    /* misc */
+    .map-placeholder { background: #e6e2d9; border-radius: 24px; height: 200px; display: flex; align-items: center; justify-content: center; color: #006838; font-weight: 500; }
+    @media (max-width: 480px) { .section-title { font-size: 2.2rem; } .hero h1 { font-size: 2.2rem; } }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-flex">
+      <div class="logo-area">
+        <img src="assets/images/logo.png" alt="Dazzling Beauty Studio Logo" onerror="this.src='https://placehold.co/200x60/006838/FBF7ED?text=Dazzling+Beauty+Studio'">
+        <div class="logo-text">Dazzling <small>BEAUTY STUDIO</small></div>
+      </div>
+      <nav>
+        <ul id="navMenu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#opening">Opening Offer</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="#appointment" class="btn btn-green">Book Appointment</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>Dazzling Beauty Studio</h1>
+      <h2>Enhance Your Beauty, <br>Inspire Your Confidence.</h2>
+      <p>Premium beauty services, nail extension, lashes extension, beauty care and professional training in Bharatpur, Chitwan.</p>
+      <div class="hero-buttons">
+        <a href="#appointment" class="btn">BOOK APPOINTMENT</a>
+        <a href="tel:+9779768562111" class="btn btn-outline">CALL NOW</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRAND OPENING -->
+  <section id="opening" class="section-padding cream-bg">
+    <div class="container">
+      <div class="opening-card">
+        <div class="opening-grid">
+          <div>
+            <span class="gold-badge"><i class="fas fa-crown"></i> GRAND OPENING</span>
+            <h2 class="section-title" style="font-size:2.8rem;">Dazzling Beauty Studio</h2>
+            <p style="font-size:1.2rem;">तपाईंलाई हार्दिक निमन्त्रणा!</p>
+            <div style="background: #006838; color:#fff; padding:12px 20px; border-radius:60px; display:inline-block; margin:12px 0;">
+              <i class="fas fa-calendar-alt"></i> २०८३/०३/२८ – २०८३/०४/३१
+            </div>
+            <p><i class="fas fa-clock gold-text"></i> बिहान १०:०० – बेलुका ७:००</p>
+            <p><i class="fas fa-map-pin gold-text"></i> Bharatpur-10, Chitwan (Synergy Road)</p>
+            <div class="opening-highlights">
+              <span><i class="fas fa-hand-sparkles"></i> Nail Extension</span>
+              <span><i class="fas fa-eye"></i> Lashes Extension</span>
+              <span><i class="fas fa-spa"></i> Beauty Care</span>
+              <span><i class="fas fa-graduation-cap"></i> Professional Training</span>
+            </div>
+            <div style="margin-top:20px;"><span class="gold-badge"><i class="fas fa-gift"></i> Special Opening Offers Available</span></div>
+          </div>
+          <div style="text-align:center; background: #f3efe5; border-radius:32px; padding:20px; min-height:180px; display:flex; align-items:center; justify-content:center; flex-direction:column;">
+            <i class="fas fa-calendar-check" style="font-size:4rem; color:#D4AF37;"></i>
+            <p style="font-weight:600; margin-top:8px;">Countdown to opening</p>
+            <div id="countdown" style="font-size:1.8rem; font-weight:700; color:#006838;">00:00:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="dual-section">
+        <div>
+          <span class="gold-text" style="letter-spacing:2px;">ABOUT US</span>
+          <h2 class="section-title">About <span>Dazzling Beauty Studio</span></h2>
+          <p style="margin-bottom:16px;">Dazzling Beauty Studio provides premium beauty services and professional training in Bharatpur, Chitwan. We blend modern techniques with personalized care.</p>
+          <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px 20px;">
+            <li><i class="fas fa-check-circle gold-text"></i> Premium Products</li>
+            <li><i class="fas fa-check-circle gold-text"></i> Professional Experts</li>
+            <li><i class="fas fa-check-circle gold-text"></i> Hygienic Environment</li>
+            <li><i class="fas fa-check-circle gold-text"></i> Modern Techniques</li>
+            <li><i class="fas fa-check-circle gold-text"></i> Customer Satisfaction</li>
+            <li><i class="fas fa-check-circle gold-text"></i> Professional Training</li>
+          </ul>
+        </div>
+        <div style="background:#e6e2d9; border-radius:40px; min-height:220px; display:flex; align-items:center; justify-content:center; background-image:url('assets/images/about.jpg'); background-size:cover; background-position:center;">
+          <span style="background:rgba(255,255,255,0.7); padding:8px 24px; border-radius:40px; font-weight:600; backdrop-filter:blur(4px);">✨ Salon Image</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section-padding cream-bg">
+    <div class="container">
+      <div style="text-align:center;"><span class="gold-text">OUR SERVICES</span><h2 class="section-title">Premium <span>Services</span></h2></div>
+      <div class="service-grid">
+        <div class="service-card"><i class="fas fa-hand-sparkles"></i><h4>Nail Extension</h4><p>Flawless, durable extensions.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-eye"></i><h4>Lashes Extension</h4><p>Full, natural volume lashes.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-spa"></i><h4>Beauty Care</h4><p>Holistic skin & body care.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-brush"></i><h4>Bridal Makeup</h4><p>Flawless bridal glam.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-smile"></i><h4>Facial</h4><p>Rejuvenating facials.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-cut"></i><h4>Hair Styling</h4><p>Trendy cuts & styling.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-leaf"></i><h4>Hair Treatment</h4><p>Nourishing hair therapy.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-feather-alt"></i><h4>Threading</h4><p>Precise eyebrow shaping.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-wax"></i><h4>Waxing</h4><p>Smooth, gentle waxing.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-allergies"></i><h4>Skin Care</h4><p>Customized skin regimen.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-paint-brush"></i><h4>Nail Art</h4><p>Creative, detailed art.</p><a href="#appointment" class="btn btn-sm btn-green">Book Now</a></div>
+        <div class="service-card"><i class="fas fa-chalkboard-teacher"></i><h4>Professional Training</h4><p>Beauty career courses.</p><a href="#training" class="btn btn-sm btn-green">Enroll</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAIL & LASHES SECTION -->
+  <section class="section-padding">
+    <div class="container dual-section">
+      <div class="feature-block"><h3><i class="fas fa-hand-sparkles gold-text"></i> Nail Extension</h3><ul><li><i class="fas fa-check"></i>Nail Art</li><li><i class="fas fa-check"></i>Gel Nails</li><li><i class="fas fa-check"></i>Acrylic Nails</li><li><i class="fas fa-check"></i>Premium Finishing</li></ul><a href="#appointment" class="btn btn-sm">BOOK NAIL APPOINTMENT</a></div>
+      <div class="feature-block"><h3><i class="fas fa-eye gold-text"></i> Lashes Extension</h3><ul><li><i class="fas fa-check"></i>Classic Lashes</li><li><i class="fas fa-check"></i>Volume Lashes</li><li><i class="fas fa-check"></i>Hybrid Lashes</li><li><i class="fas fa-check"></i>Natural Look & Care</li></ul><a href="#appointment" class="btn btn-sm">BOOK LASH APPOINTMENT</a></div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section id="training" class="section-padding cream-bg">
+    <div class="container">
+      <h2 class="section-title">Professional <span>Beauty Training</span></h2>
+      <div class="training-grid">
+        <div class="training-item"><h4>Advanced Nail Extension</h4><p>Duration: 2 weeks</p><p><i class="fas fa-certificate gold-text"></i> Certificate</p><a href="#appointment" class="btn btn-sm btn-green">ENROLL NOW</a></div>
+        <div class="training-item"><h4>Nail Art Training</h4><p>Duration: 1 week</p><p><i class="fas fa-certificate gold-text"></i> Certificate</p><a href="#appointment" class="btn btn-sm btn-green">ENROLL NOW</a></div>
+        <div class="training-item"><h4>Classic Lash Extension</h4><p>Duration: 3 days</p><p><i class="fas fa-certificate gold-text"></i> Certificate</p><a href="#appointment" class="btn btn-sm btn-green">ENROLL NOW</a></div>
+        <div class="training-item"><h4>Volume Lash Extension</h4><p>Duration: 4 days</p><p><i class="fas fa-certificate gold-text"></i> Certificate</p><a href="#appointment" class="btn btn-sm btn-green">ENROLL NOW</a></div>
+        <div class="training-item"><h4>Beauty Care Training</h4><p>Duration: 1 month</p><p><i class="fas fa-certificate gold-text"></i> Certificate</p><a href="#appointment" class="btn btn-sm btn-green">ENROLL NOW</a></div>
+        <div class="training-item"><h4>Professional Beauty Course</h4><p>Duration: 3 months</p><p><i class="fas fa-certificate gold-text"></i> Certificate</p><a href="#appointment" class="btn btn-sm btn-green">ENROLL NOW</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPENING SPECIAL OFFER BANNER -->
+  <section class="section-padding" style="background:#006838; color:#fff;">
+    <div class="container" style="text-align:center;">
+      <span class="gold-badge" style="background:#D4AF37; color:#006838;">GRAND OPENING SPECIAL OFFER</span>
+      <h2 style="font-size:2.4rem; margin:12px 0;">Opening Special Discount</h2>
+      <p>Special offers available for a limited time. २०८३/०३/२८ – २०८३/०४/३१</p>
+      <a href="#appointment" class="btn" style="background:#fff; color:#006838; margin-top:12px;">GET OFFER</a>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE + STATS -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center;">Why <span>Choose Us</span></h2>
+      <div class="why-grid">
+        <div class="why-card"><i class="fas fa-crown"></i><h4>Premium Products</h4></div>
+        <div class="why-card"><i class="fas fa-user-md"></i><h4>Professional Experts</h4></div>
+        <div class="why-card"><i class="fas fa-wind"></i><h4>Hygienic Environment</h4></div>
+        <div class="why-card"><i class="fas fa-microchip"></i><h4>Modern Techniques</h4></div>
+        <div class="why-card"><i class="fas fa-tags"></i><h4>Affordable Packages</h4></div>
+        <div class="why-card"><i class="fas fa-smile"></i><h4>Customer Satisfaction</h4></div>
+      </div>
+      <!-- STATS -->
+      <div class="stats-grid" style="margin-top:40px;">
+        <div class="stat-item"><div class="stat-number" data-count="500">0</div><p>Happy Clients</p></div>
+        <div class="stat-item"><div class="stat-number" data-count="100">0</div><p>Training Students</p></div>
+        <div class="stat-item"><div class="stat-number" data-count="15">0</div><p>Beauty Services</p></div>
+        <div class="stat-item"><div class="stat-number" data-count="5">0</div><p>★ Premium Experience</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section-padding cream-bg">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center;">Our <span>Gallery</span></h2>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item"><img src="assets/images/gallery-1.jpg" alt="Nail extension" onerror="this.src='https://placehold.co/400x400/FBF7ED/006838?text=Nail+Art'"></div>
+        <div class="gallery-item"><img src="assets/images/gallery-2.jpg" alt="Lashes" onerror="this.src='https://placehold.co/400x400/FBF7ED/006838?text=Lashes'"></div>
+        <div class="gallery-item"><img src="assets/images/gallery-3.jpg" alt="Beauty care" onerror="this.src='https://placehold.co/400x400/FBF7ED/006838?text=Beauty+Care'"></div>
+        <div class="gallery-item"><img src="assets/images/gallery-4.jpg" alt="Training" onerror="this.src='https://placehold.co/400x400/FBF7ED/006838?text=Training'"></div>
+        <div class="gallery-item"><img src="assets/images/nail-1.jpg" alt="Nail" onerror="this.src='https://placehold.co/400x400/FBF7ED/006838?text=Nail+Extension'"></div>
+        <div class="gallery-item"><img src="assets/images/lashes-1.jpg" alt="Lashes" onerror="this.src='https://placehold.co/400x400/FBF7ED/006838?text=Volume+Lashes'"></div>
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox"><span class="close" id="closeLightbox">&times;</span><img id="lightboxImg" src="" alt=""></div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section-padding">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center;">Client <span>Testimonials</span></h2>
+      <div class="testimonial-slider" id="testimonialSlider">
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Amazing nail art! The team is so professional."</p><h4>— Sita R.</h4></div>
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Best lash extension in Chitwan. Love my new look!"</p><h4>— Priya K.</h4></div>
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"I did the training course, now I run my own salon. Thank you!"</p><h4>— Anjali M.</h4></div>
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Very hygienic and cozy atmosphere. Highly recommend."</p><h4>— Riya S.</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPOINTMENT -->
+  <section id="appointment" class="section-padding cream-bg">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center;">Book <span>Appointment</span></h2>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:30px;">
+        <div>
+          <form id="appointmentForm">
+            <div class="form-group"><label>Full Name</label><input type="text" id="fullName" required placeholder="Your name"></div>
+            <div class="form-group"><label>Phone Number</label><input type="tel" id="phone" required placeholder="+977-xxxxxxxx"></div>
+            <div class="form-group"><label>Email</label><input type="email" id="email" placeholder="you@example.com"></div>
+            <div class="form-group"><label>Select Service</label><select id="service"><option>Nail Extension</option><option>Lashes Extension</option><option>Beauty Care</option><option>Bridal Makeup</option><option>Facial</option><option>Hair Styling</option><option>Professional Training</option></select></div>
+            <div class="form-group"><label>Preferred Date</label><input type="date" id="prefDate"></div>
+            <div class="form-group"><label>Preferred Time</label><input type="time" id="prefTime"></div>
+            <div class="form-group"><label>Message</label><textarea id="msg" placeholder="Any special requests"></textarea></div>
+            <button type="submit" class="btn btn-green">BOOK APPOINTMENT</button>
+          </form>
+          <div id="successMsg" class="success-msg" style="margin-top:16px;"><i class="fas fa-check-circle"></i> Appointment booked! We'll contact you.</div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:20px;">
+          <div style="background:#fff; padding:24px; border-radius:32px;"><i class="fas fa-phone-alt gold-text"></i> <a href="tel:+9779768562111">+977-9768562111</a></div>
+          <div style="background:#fff; padding:24px; border-radius:32px;"><i class="fab fa-whatsapp green-text"></i> <a href="https://wa.me/9779768562111" target="_blank">WhatsApp Booking</a></div>
+          <div class="map-placeholder"><i class="fas fa-map-marker-alt"></i> Bharatpur-10, Chitwan (Synergy Road)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-padding">
+    <div class="container contact-grid">
+      <div><h2 class="section-title">Get in <span>Touch</span></h2><p><i class="fas fa-map-pin gold-text"></i> Bharatpur-10, Chitwan (Synergy Road)</p><p><i class="fas fa-phone gold-text"></i> +977-9768562111</p><p><i class="fas fa-clock gold-text"></i> 10:00 AM – 7:00 PM</p><div class="social-icons"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-tiktok"></i></a><a href="#"><i class="fab fa-whatsapp"></i></a></div></div>
+      <div class="map-placeholder" style="height:220px;"><i class="fas fa-map"></i> Google Map placeholder</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><img src="assets/images/logo.png" alt="Dazzling Beauty Studio" style="max-height:50px;" onerror="this.src='https://placehold.co/150x50/006838/FBF7ED?text=Dazzling'"><p>Enhance Your Beauty, Inspire Your Confidence</p></div>
+        <div><h4>Quick Links</h4><a href="#home">Home</a><br><a href="#services">Services</a><br><a href="#training">Training</a><br><a href="#gallery">Gallery</a></div>
+        <div><h4>Contact</h4><p>Bharatpur-10, Chitwan</p><p>+977-9768562111</p></div>
+        <div><h4>Follow</h4><div class="social-icons"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-tiktok"></i></a></div></div>
+      </div>
+      <div class="footer-bottom">© 2026 Dazzling Beauty Studio. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <div class="floating">
+    <a href="https://wa.me/9779768562111" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+9779768562111" class="call" aria-label="Call"><i class="fas fa-phone-alt"></i></a>
+    <a href="#" class="top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+  </div>
+
+  <!-- SCHEMA -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BeautySalon", "name": "Dazzling Beauty Studio", "description": "Premium beauty services, nail & lashes extension, professional training in Bharatpur, Chitwan.", "address": { "@type": "PostalAddress", "streetAddress": "Bharatpur-10, Synergy Road", "addressLocality": "Chitwan", "addressCountry": "Nepal" }, "telephone": "+977-9768562111", "openingHours": "Mo-Su 10:00-19:00" }
+  </script>
+
+  <script>
+    (function() {
+      // Hamburger
+      const hamburger = document.getElementById('hamburger');
+      const navMenu = document.getElementById('navMenu');
+      hamburger.addEventListener('click', function(e) {
+        e.stopPropagation();
+        navMenu.classList.toggle('active');
+      });
+      document.addEventListener('click', function(e) {
+        if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) navMenu.classList.remove('active');
+      });
+
+      // Countdown (dummy: until 2083/03/28 approx, we set a future date)
+      function updateCountdown() {
+        const target = new Date('2026-05-15T00:00:00'); // approx 2083/03/28
+        const now = new Date();
+        const diff = Math.max(0, target - now);
+        const days = Math.floor(diff / (1000*60*60*24));
+        const h = Math.floor((diff % (1000*60*60*24)) / (1000*60*60));
+        const m = Math.floor((diff % (1000*60*60)) / (1000*60));
+        const s = Math.floor((diff % (1000*60)) / 1000);
+        document.getElementById('countdown').textContent = `${days}d ${h}h ${m}m ${s}s`;
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // Counter animation on scroll
+      const counters = document.querySelectorAll('.stat-number');
+      let counted = false;
+      function animateCounters() {
+        if (counted) return;
+        const trigger = counters[0]?.getBoundingClientRect().top;
+        if (trigger && trigger < window.innerHeight - 100) {
+          counters.forEach(c => {
+            const target = parseInt(c.getAttribute('data-count'));
+            let current = 0;
+            const increment = Math.ceil(target / 60);
+            const interval = setInterval(() => {
+              current += increment;
+              if (current >= target) { current = target; clearInterval(interval); }
+              c.textContent = current;
+            }, 30);
+          });
+          counted = true;
+        }
+      }
+      window.addEventListener('scroll', animateCounters);
+      window.addEventListener('load', function() { setTimeout(animateCounters, 500); });
+
+      // Lightbox
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      document.querySelectorAll('.gallery-item img').forEach(img => {
+        img.addEventListener('click', function() {
+          lightbox.classList.add('active');
+          lightboxImg.src = this.src;
+        });
+      });
+      document.getElementById('closeLightbox').addEventListener('click', function() { lightbox.classList.remove('active'); });
+      lightbox.addEventListener('click', function(e) { if (e.target === lightbox) lightbox.classList.remove('active'); });
+
+      // Appointment form
+      const form = document.getElementById('appointmentForm');
+      const success = document.getElementById('successMsg');
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        if (!name || !phone) { alert('Please fill in Name and Phone'); return; }
+        success.style.display = 'block';
+        form.reset();
+        setTimeout(() => { success.style.display = 'none'; }, 5000);
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const href = this.getAttribute('href');
+          if (href === '#') return;
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (navMenu.classList.contains('active')) navMenu.classList.remove('active');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
