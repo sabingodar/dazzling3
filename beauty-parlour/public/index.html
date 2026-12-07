@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore beauty services and request an appointment at Dazzling Beauty Studio in Bharatpur, Chitwan.">
+  <title>Dazzling Beauty Studio · Bharatpur</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="shell header">
+    <a class="brand" href="/" aria-label="Dazzling Beauty Studio home">Dazzling <span>BEAUTY STUDIO</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#visit">Visit us</a>
+      <a class="button small" href="#booking">Book a visit</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Beauty salon in Bharatpur, Chitwan</p>
+        <h1 id="hero-title">Beauty, on <em>your terms.</em></h1>
+        <p>From a fresh set of nails to your bridal look, make time for the beauty rituals you love.</p>
+        <a class="button" href="#booking">Request an appointment</a>
+      </div>
+      <img src="/hero.jpg" alt="Beauty editorial portrait with soft bridal makeup and a warm red manicure" fetchpriority="high" width="1120" height="1400">
+    </section>
+    <section class="shell services" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">The studio menu</p>
+        <h2>Find your next look.</h2>
+      </div>
+      <ul class="menu">
+        <li><a href="#booking" data-service="Nail Extensions"><strong>Nail Extensions</strong><span>Gel, acrylic and nail art</span><b aria-hidden="true">+</b></a></li>
+        <li><a href="#booking" data-service="Lash Extensions"><strong>Lash Extensions</strong><span>Classic, volume and hybrid sets</span><b aria-hidden="true">+</b></a></li>
+        <li><a href="#booking" data-service="Bridal Makeup"><strong>Bridal Makeup</strong><span>Makeup for your wedding day</span><b aria-hidden="true">+</b></a></li>
+        <li><a href="#booking" data-service="Facials & Beauty Care"><strong>Facials &amp; Beauty Care</strong><span>Facials and salon beauty services</span><b aria-hidden="true">+</b></a></li>
+        <li><a href="#booking" data-service="Hair Styling"><strong>Hair Styling</strong><span>Styling for everyday and special occasions</span><b aria-hidden="true">+</b></a></li>
+        <li><a href="#booking" data-service="Professional Training"><strong>Professional Training</strong><span>Ask about beauty training at the studio</span><b aria-hidden="true">+</b></a></li>
+      </ul>
+    </section>
+    <section class="booking" id="booking">
+      <div class="shell booking-grid">
+        <div>
+          <p class="eyebrow">Appointments</p>
+          <h2>Make time<br>for yourself.</h2>
+          <p>Choose a service and your preferred date. The studio will contact you to confirm availability and time.</p>
+        </div>
+        <form id="booking-form" action="/api/bookings" method="post">
+          <label>Full name<input name="name" autocomplete="name" maxlength="80" required></label>
+          <label>Phone number<input name="phone" type="tel" autocomplete="tel" maxlength="25" required></label>
+          <label>Service<select name="service" required>
+            <option value="" selected disabled>Choose a service</option>
+            <option>Nail Extensions</option><option>Lash Extensions</option><option>Bridal Makeup</option>
+            <option>Facials &amp; Beauty Care</option><option>Hair Styling</option><option>Professional Training</option>
+          </select></label>
+          <label>Preferred date<input name="date" type="date" required></label>
+          <button class="button" type="submit">Send booking request</button>
+          <p id="booking-status" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer" id="visit">
+    <div><p class="eyebrow">Visit the studio</p><h2>Dazzling Beauty Studio</h2></div>
+    <address>Bharatpur-10, Synergy Road, Chitwan<br>10:00 AM – 7:00 PM<br><a href="tel:+9779768562111">+977 9768562111</a></address>
+  </footer>
+</body>
+</html>
